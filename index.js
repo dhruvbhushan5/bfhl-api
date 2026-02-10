@@ -36,7 +36,7 @@ app.post("/bfhl", async (req, res) => {
 
     return res.json({
       is_success: true,
-      official_email: "dhruv1564.be23@chitkara.edu.in",
+      official_email: "charushi1557.be23@chitkara.edu.in",
       data: fib
     });
   }
@@ -55,7 +55,7 @@ app.post("/bfhl", async (req, res) => {
 
     return res.json({
       is_success: true,
-      official_email: "dhruv1564.be23@chitkara.edu.in",
+      official_email: "charushi1557.be23@chitkara.edu.in",
       data: arr.filter(isPrime)
     });
   }
@@ -71,7 +71,7 @@ app.post("/bfhl", async (req, res) => {
 
     return res.json({
       is_success: true,
-      official_email: "dhruv1564.be23@chitkara.edu.in",
+      official_email: "charushi1557.be23@chitkara.edu.in",
       data: result
     });
   }
@@ -85,7 +85,7 @@ app.post("/bfhl", async (req, res) => {
 
     return res.json({
       is_success: true,
-      official_email: "dhruv1564.be23@chitkara.edu.in",
+      official_email: "charushi1557.be23@chitkara.edu.in",
       data: result
     });
   }
@@ -94,7 +94,7 @@ app.post("/bfhl", async (req, res) => {
   if (key === "AI") {
     return res.json({
       is_success: true,
-      official_email: "dhruv1564.be23@chitkara.edu.in",
+      official_email: "charushi1557.be23@chitkara.edu.in",
       data: `AI response to: "${body.AI}"`
     });
   }
@@ -102,7 +102,7 @@ app.post("/bfhl", async (req, res) => {
   // Unsupported
   return res.status(400).json({
     is_success: false,
-    official_email: "dhruv1564.be23@chitkara.edu.in",
+    official_email: "charushi1557.be23@chitkara.edu.in",
     data: "Unsupported key"
   });
 });
